@@ -118,7 +118,7 @@ Pin a profile to a source, pass a candidate list, or let AI choose automatically
 
 | Platform | Download | Run |
 |----------|----------|-----|
-| **Windows x64** | [Horizon-Windows-x64.exe](../../releases) | Run installer → launch Horizon |
+| **Windows x64** | [Horizon-Windows-x64.7z](../../releases) | Run installer → launch Horizon |
 | **Linux x64** | [Horizon-Linux-x64.run](../../releases) | `chmod +x` → run installer |
 | **macOS Apple Silicon** | [Horizon-macOS-arm64.dmg](../../releases) | Open DMG → drag to Applications |
 
